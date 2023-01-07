@@ -6,7 +6,7 @@
 
 ## Options
 
-```bash
+```text
 ./squaredle.py --help                                                              
 usage: PySquaredle [-h] [-c] [-g] [-l] [-n] [-N] [-r] [-s] [-w WORD_LIST] [-u] [-o] [letters]
 
