@@ -8,13 +8,12 @@
 
 ```text
 ./squaredle.py --help                                                              
-usage: PySquaredle [-h] [-c] [-g] [-l] [-n] [-N] [-r] [-s] [-w WORD_LIST] [-u] [-o] [letters]
+usage: PySquaredle [-h] [-c] [-g] [-l] [-n] [-N] [-r] [-s] [-w WORD_LIST] [-u] [-o] [-m] [letters]
 
 Solves the Squaredle puzzle, as seen on https://squaredle.app
 
 positional arguments:
-  letters               the puzzle letters. If not specified will try to download from
-                        https://squaredle.app
+  letters               the puzzle letters. If not specified will try to download from https://squaredle.app
 
 options:
   -h, --help            show this help message and exit
@@ -29,4 +28,6 @@ options:
                         use different word list to default (./word_list.txt)
   -u, --gui             run in GUI mode. Other flags affect text output, not GUI
   -o, --rainbow         in GUI mode, don't reset color palette for each word
+  -m, --multiple        in GUI mode, show all solutions for a given word. (messy)
+
 ```
