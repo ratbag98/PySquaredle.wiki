@@ -2,7 +2,7 @@
 
 ## See it in action
 
-[Video of the GUI in action](https://youtu.be/UmehAN-eWkE)
+[Video of the GUI in action](https://youtu.be/94xFb8RQ71g)
 
 ## Options
 
